@@ -11,6 +11,11 @@ export default defineType({
       type: 'string',
     }),
     defineField({
+      name: 'categoryImage',
+      title: 'Category Image',
+      type: 'image'
+    }),
+    defineField({
       name: 'description',
       title: 'Description',
       type: 'text',
